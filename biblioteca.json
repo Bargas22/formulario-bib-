@@ -1,0 +1,24 @@
+[
+  {
+    "isbn": "daushduaduah",
+    "titulo": "marconeee",
+    "autor": "marconeee",
+    "genero": "marconeee",
+    "ano_publicacao": "1134",
+    "editora": "marconeeee  pictures",
+    "paginas": "9999",
+    "status": "emprestado",
+    "localizacao": "Area 51 "
+  },
+  {
+    "isbn": "marcone",
+    "titulo": "Marcone biblia",
+    "autor": "Marconeeeee",
+    "genero": "Marconeeeee",
+    "ano_publicacao": "931",
+    "editora": "Marconeeee",
+    "paginas": "15321",
+    "status": "emprestado",
+    "localizacao": "Catacumba em israel no antigo palacio destruido do rei Jeroboão"
+  }
+]
